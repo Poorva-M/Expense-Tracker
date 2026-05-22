@@ -7,17 +7,9 @@ Xpens helps users track daily expenses, visualize spending habits, and manage bu
 This project is open-source and available for educational and personal use.
 
 ---
-## Live App:
-
-
----
 
 ## 🎥 Demo Video
 https://github.com/Poorva-M/Expense-Tracker/raw/refs/heads/main/ExpenseTracker.mp4
-
----
-
-## Mobile Responsive:
 
 
 ---
