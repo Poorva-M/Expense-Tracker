@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard — Xpens</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/dashboard.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="dash-nav">
+    <a href="index.html" class="nav-logo">
+      <svg class="logo-icon" viewBox="0 0 36 36" fill="none">
+        <rect width="36" height="36" rx="10" fill="#b8f55a"/>
+        <path d="M10 18h16M18 10v16" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="18" cy="18" r="5" stroke="#000" stroke-width="2" fill="none"/>
+        <path d="M13 13l10 10M23 13L13 23" stroke="#000" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
+      </svg>
+      <span>Xpens</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-user">
+        <div class="user-avatar" id="user-avatar">R</div>
+        <span id="user-name-display">User</span>
+      </div>
+      <button class="logout-btn" onclick="handleLogout()">Sign Out</button>
+    </div>
+  </nav>
+
+  <!-- WELCOME BANNER -->
+  <div class="welcome-banner">
+    <div class="welcome-text">
+      <span class="welcome-hey">Hey, <strong id="welcome-name">User</strong> 👋</span>
+      <span class="welcome-sub">Here's your spending overview</span>
+    </div>
+    <div class="welcome-date" id="today-date"></div>
+  </div>
+
+  <!-- MAIN LAYOUT -->
+  <main class="dashboard">
+
+    <!-- Stats Row -->
+    <div class="stats-row">
+      <div class="stat-card accent">
+        <div class="stat-label">Total Spent</div>
+        <div class="stat-value" id="total">₹0.00</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Transactions</div>
+        <div class="stat-value" id="count">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Top Category</div>
+        <div class="stat-value small" id="top-cat">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Avg per Entry</div>
+        <div class="stat-value" id="avg">₹0</div>
+      </div>
+    </div>
+
+    <!-- Two column: Add + Chart -->
+    <div class="mid-row">
+
+      <!-- Add Expense -->
+      <div class="card">
+        <h2>Add Expense</h2>
+        <div class="form-group">
+          <label>Description</label>
+          <input type="text" id="desc" placeholder="e.g. Lunch, Uber ride..."/>
+        </div>
+        <div class="form-group">
+          <label>Amount (₹)</label>
+          <input type="number" id="amount" placeholder="0.00" min="0" step="0.01"/>
+        </div>
+        <div class="form-group">
+          <label>Category</label>
+          <select id="category">
+            <option value="Food">🍕 Food</option>
+            <option value="Travel">🚗 Travel</option>
+            <option value="Shopping">🛍️ Shopping</option>
+            <option value="Health">💊 Health</option>
+            <option value="Entertainment">🎮 Entertainment</option>
+            <option value="Bills">💡 Bills</option>
+            <option value="Other">📦 Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Date</label>
+          <input type="date" id="date"/>
+        </div>
+        <button class="add-btn" id="add-btn">+ Add Expense</button>
+      </div>
+
+      <!-- Chart -->
+      <div class="card chart-card">
+        <h2>Spending Breakdown</h2>
+        <div class="chart-wrap">
+          <canvas id="chart" style="display:none"></canvas>
+          <div class="chart-empty" id="chart-empty">
+            <div class="empty-icon">📭</div>
+            No data yet.<br/>Add an expense to see your chart.
+          </div>
+        </div>
+        <div class="legend" id="legend"></div>
+      </div>
+    </div>
+
+    <!-- Filters + List -->
+    <div class="card full-width">
+      <div class="list-header">
+        <h2>All Expenses</h2>
+        <div class="filters">
+          <select id="filter-cat" onchange="applyFilters()">
+            <option value="all">All Categories</option>
+            <option value="Food">🍕 Food</option>
+            <option value="Travel">🚗 Travel</option>
+            <option value="Shopping">🛍️ Shopping</option>
+            <option value="Health">💊 Health</option>
+            <option value="Entertainment">🎮 Entertainment</option>
+            <option value="Bills">💡 Bills</option>
+            <option value="Other">📦 Other</option>
+          </select>
+          <select id="filter-sort" onchange="applyFilters()">
+            <option value="newest">Newest First</option>
+            <option value="oldest">Oldest First</option>
+            <option value="highest">Highest Amount</option>
+            <option value="lowest">Lowest Amount</option>
+          </select>
+          <button class="clear-btn" onclick="handleClearAll()">🗑 Clear All</button>
+        </div>
+      </div>
+      <ul class="expense-list" id="list"></ul>
+      <div class="empty-msg" id="empty-msg">No expenses logged yet. Start adding above!</div>
+    </div>
+
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/chartManager.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

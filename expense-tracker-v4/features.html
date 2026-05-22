@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Features — Xpens</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/landing.css"/>
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">
+      <svg class="logo-icon" viewBox="0 0 36 36" fill="none">
+        <rect width="36" height="36" rx="10" fill="#b8f55a"/>
+        <path d="M10 18h16M18 10v16" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="18" cy="18" r="5" stroke="#000" stroke-width="2" fill="none"/>
+        <path d="M13 13l10 10M23 13L13 23" stroke="#000" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
+      </svg>
+      <span>Xpens</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="features.html" class="nav-active">Features</a>
+      <a href="about.html">About</a>
+      <a href="login.html" class="nav-cta">Get Started</a>
+    </div>
+    <button class="nav-burger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html" onclick="toggleMenu()">Home</a>
+    <a href="features.html" onclick="toggleMenu()">Features</a>
+    <a href="about.html" onclick="toggleMenu()">About</a>
+    <a href="login.html" class="mobile-cta" onclick="toggleMenu()">Get Started</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-bg"><div class="blob blob1"></div><div class="grid-overlay"></div></div>
+    <div class="page-hero-content">
+      <button class="back-btn" onclick="history.back()">← Back</button>
+      <div class="page-badge">✦ Everything you need</div>
+      <h1 class="page-title">Built for real<br/><span class="gradient-text">financial clarity.</span></h1>
+      <p class="page-sub">Every feature is designed to make tracking expenses feel effortless — not like work.</p>
+    </div>
+  </div>
+
+  <!-- FEATURES GRID -->
+  <section class="features-page">
+    <div class="features-grid-big">
+
+      <div class="feature-card-big feat-wide">
+        <div class="feat-header">
+          <div class="feat-ico">📊</div>
+          <h3>Live Doughnut Charts</h3>
+        </div>
+        <p>Your spending breakdown updates in real-time as you add or remove expenses. Built on Chart.js — smooth, responsive, and always accurate.</p>
+        <div class="feat-tag-row">
+          <span class="feat-tag">Real-time</span>
+          <span class="feat-tag">Animated</span>
+          <span class="feat-tag">Responsive</span>
+        </div>
+      </div>
+
+      <div class="feature-card-big">
+        <div class="feat-header">
+          <div class="feat-ico">🗂️</div>
+          <h3>7 Smart Categories</h3>
+        </div>
+        <p>Food, Travel, Shopping, Health, Entertainment, Bills, and Other. Each auto-color-coded across charts and lists.</p>
+        <div class="feat-tag-row">
+          <span class="feat-tag">Color-coded</span>
+          <span class="feat-tag">Sortable</span>
+        </div>
+      </div>
+
+      <div class="feature-card-big">
+        <div class="feat-header">
+          <div class="feat-ico">👤</div>
+          <h3>Multi-User Accounts</h3>
+        </div>
+        <p>Each user has their own private, isolated data. Switch between accounts without data mixing — perfect for families or shared devices.</p>
+        <div class="feat-tag-row">
+          <span class="feat-tag">Isolated</span>
+          <span class="feat-tag">Secure</span>
+        </div>
+      </div>
+
+      <div class="feature-card-big feat-wide">
+        <div class="feat-header">
+          <div class="feat-ico">💾</div>
+          <h3>Offline-First & Private</h3>
+        </div>
+        <p>Your data lives exclusively in your browser's localStorage. No server, no cloud, no third-party access. Close the tab and your data is still there when you return. Works without internet after first load.</p>
+        <div class="feat-tag-row">
+          <span class="feat-tag">Zero server</span>
+          <span class="feat-tag">Offline</span>
+          <span class="feat-tag">Private by default</span>
+        </div>
+      </div>
+
+      <div class="feature-card-big">
+        <div class="feat-header">
+          <div class="feat-ico">🔍</div>
+          <h3>Smart Summary Stats</h3>
+        </div>
+        <p>Total spent, transaction count, top category, and average per entry — always visible at the top of your dashboard.</p>
+        <div class="feat-tag-row">
+          <span class="feat-tag">At-a-glance</span>
+          <span class="feat-tag">Instant</span>
+        </div>
+      </div>
+
+      <div class="feature-card-big">
+        <div class="feat-header">
+          <div class="feat-ico">⚡</div>
+          <h3>Zero Loading</h3>
+        </div>
+        <p>No API calls, no loading spinners, no network latency. Everything happens locally in your browser at native speed.</p>
+        <div class="feat-tag-row">
+          <span class="feat-tag">Instant</span>
+          <span class="feat-tag">Lightweight</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TECH STACK -->
+  <section class="tech-section">
+    <div class="section-label">✦ Under the hood</div>
+    <h2 class="section-title">Pure web tech.<br/>No dependencies<br/><span class="gradient-text">worth worrying about.</span></h2>
+    <div class="tech-pills">
+      <div class="tech-pill">HTML5</div>
+      <div class="tech-pill">CSS3</div>
+      <div class="tech-pill">Vanilla JS</div>
+      <div class="tech-pill">Chart.js</div>
+      <div class="tech-pill">localStorage</div>
+      <div class="tech-pill">sessionStorage</div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band">
+    <div class="cta-inner">
+      <h2>All features, completely free.</h2>
+      <p>No credit card. No email. Start in seconds.</p>
+      <a href="login.html" class="btn-primary">Get Started →</a>
+    </div>
+    <div class="cta-glow"></div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-left">
+      <a href="index.html" class="nav-logo footer-logo-link">
+        <svg class="logo-icon logo-sm" viewBox="0 0 36 36" fill="none">
+          <rect width="36" height="36" rx="10" fill="#b8f55a"/>
+          <path d="M10 18h16M18 10v16" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="18" cy="18" r="5" stroke="#000" stroke-width="2" fill="none"/>
+        </svg>
+        <span>Xpens</span>
+      </a>
+      <p>Your data never leaves your browser.</p>
+    </div>
+    <div class="footer-links">
+      <a href="features.html">Features</a>
+      <a href="about.html">About</a>
+      <a href="login.html">Login</a>
+    </div>
+  </footer>
+
+  <script src="js/auth.js"></script>
+  <script>function toggleMenu() { document.getElementById('mobile-menu').classList.toggle('open'); }</script>
+</body>
+</html>

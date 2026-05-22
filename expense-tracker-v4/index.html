@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Xpens — Smart Money Management</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/landing.css"/>
+</head>
+
+<body class="page-index">
+  <div class="page-wrapper">
+  <!-- NAV -->
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">
+      <svg class="logo-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="36" height="36" rx="10" fill="#b8f55a"/>
+        <path d="M10 18h16M18 10v16" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="18" cy="18" r="5" stroke="#000" stroke-width="2" fill="none"/>
+        <path d="M13 13l10 10M23 13L13 23" stroke="#000" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
+      </svg>
+      <span>Xpens</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" class="nav-active">Home</a>
+      <a href="features.html">Features</a>
+      <a href="about.html">About</a>
+      <a href="login.html" class="nav-cta">Get Started</a>
+    </div>
+    <button class="nav-burger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html" onclick="toggleMenu()">Home</a>
+    <a href="features.html" onclick="toggleMenu()">Features</a>
+    <a href="about.html" onclick="toggleMenu()">About</a>
+    <a href="login.html" class="mobile-cta" onclick="toggleMenu()">Get Started</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="blob blob1"></div>
+      <div class="blob blob2"></div>
+      <div class="blob blob3"></div>
+      <div class="grid-overlay"></div>
+      <div class="hex-pattern"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Free & Private — Data stays on your device
+      </div>
+      <h1 class="hero-title">
+        Know exactly<br/>where your<br/><span class="gradient-text">money flows.</span>
+      </h1>
+      <p class="hero-sub">Track expenses by category, visualize spending habits, and take control of your finances — all in your browser, no signup required.</p>
+      <div class="hero-actions">
+        <a href="login.html" class="btn-primary">Start Tracking →</a>
+        <a href="features.html" class="btn-ghost">See Features</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><span class="hstat-num">7</span><span class="hstat-label">Categories</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hstat-num">0ms</span><span class="hstat-label">Load Time</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hstat-num">100%</span><span class="hstat-label">Private</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="mock-card">
+        <div class="mock-header">
+          <div class="mock-label">TOTAL SPENT</div>
+          <div class="mock-badge-tag">This Month</div>
+        </div>
+        <div class="mock-amount">₹24,830</div>
+        <div class="mock-trend">↑ 12% from last month</div>
+        <div class="mock-bars">
+          <div class="mock-bar" style="--h:75%;--c:#b8f55a"><span>Food</span></div>
+          <div class="mock-bar" style="--h:45%;--c:#5af2c8"><span>Travel</span></div>
+          <div class="mock-bar" style="--h:90%;--c:#f25a8a"><span>Shopping</span></div>
+          <div class="mock-bar" style="--h:30%;--c:#a45af2"><span>Bills</span></div>
+          <div class="mock-bar" style="--h:55%;--c:#f2a45a"><span>Health</span></div>
+        </div>
+      </div>
+      <div class="floating-chip chip1">
+        <span class="chip-icon">🍕</span>
+        <div>
+          <div class="chip-name">Lunch</div>
+          <div class="chip-amt">₹380</div>
+        </div>
+      </div>
+      <div class="floating-chip chip2">
+        <span class="chip-icon">🚗</span>
+        <div>
+          <div class="chip-name">Uber</div>
+          <div class="chip-amt">₹220</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-left">
+      <a href="index.html" class="nav-logo footer-logo-link">
+        <svg class="logo-icon logo-sm" viewBox="0 0 36 36" fill="none">
+          <rect width="36" height="36" rx="10" fill="#b8f55a"/>
+          <path d="M10 18h16M18 10v16" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="18" cy="18" r="5" stroke="#000" stroke-width="2" fill="none"/>
+        </svg>
+        <span>Xpens</span>
+      </a>
+      <p>Your data never leaves your browser.</p>
+    </div>
+    <div class="footer-strips">
+      <div class="fstrip-item">
+        <span class="fstrip-icon">📊</span>
+        <div><strong>Live Charts</strong><span>Real-time visual breakdown</span></div>
+      </div>
+      <div class="fstrip-divider"></div>
+      <div class="fstrip-item">
+        <span class="fstrip-icon">🔒</span>
+        <div><strong>100% Private</strong><span>No server, no cloud</span></div>
+      </div>
+      <div class="fstrip-divider"></div>
+      <div class="fstrip-item">
+        <span class="fstrip-icon">👤</span>
+        <div><strong>Multi-User</strong><span>Switch accounts freely</span></div>
+      </div>
+      <div class="fstrip-divider"></div>
+      <div class="fstrip-item">
+        <span class="fstrip-icon">⚡</span>
+        <div><strong>Instant</strong><span>No loading, no waits</span></div>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="features.html">Features</a>
+      <a href="about.html">About</a>
+      <a href="login.html">Login</a>
+    </div>
+  </footer>
+
+  </div><!-- end page-wrapper -->
+
+  <script src="js/auth.js"></script>
+  <script>
+    function toggleMenu() {
+      document.getElementById('mobile-menu').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>

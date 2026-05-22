@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About — Xpens</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/landing.css"/>
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">
+      <svg class="logo-icon" viewBox="0 0 36 36" fill="none">
+        <rect width="36" height="36" rx="10" fill="#b8f55a"/>
+        <path d="M10 18h16M18 10v16" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="18" cy="18" r="5" stroke="#000" stroke-width="2" fill="none"/>
+        <path d="M13 13l10 10M23 13L13 23" stroke="#000" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
+      </svg>
+      <span>Xpens</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="about.html" class="nav-active">About</a>
+      <a href="login.html" class="nav-cta">Get Started</a>
+    </div>
+    <button class="nav-burger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html" onclick="toggleMenu()">Home</a>
+    <a href="features.html" onclick="toggleMenu()">Features</a>
+    <a href="about.html" onclick="toggleMenu()">About</a>
+    <a href="login.html" class="mobile-cta" onclick="toggleMenu()">Get Started</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-bg"><div class="blob blob2"></div><div class="grid-overlay"></div></div>
+    <div class="page-hero-content">
+      <button class="back-btn" onclick="history.back()">← Back</button>
+      <div class="page-badge">✦ The project</div>
+      <h1 class="page-title">Built for simplicity.<br/><span class="gradient-text">Designed with purpose.</span></h1>
+      <p class="page-sub">Xpens is a lightweight, privacy-first expense tracker that runs entirely in your browser.</p>
+    </div>
+  </div>
+
+  <!-- ABOUT CONTENT -->
+  <section class="about-section">
+
+    <div class="about-block">
+      <div class="about-label">✦ The philosophy</div>
+      <h2>Your finances,<br/>your data.</h2>
+      <p>Most finance apps require you to hand over your data to a server. We think that's backwards. Xpens keeps everything in your browser — the only person who can ever see your data is you.</p>
+      <p>No accounts to verify. No emails to confirm. No privacy policy to read. Just open the app and start tracking.</p>
+    </div>
+
+    <div class="about-cards">
+      <div class="about-card">
+        <div class="about-card-num">01</div>
+        <h3>Zero backend</h3>
+        <p>Xpens is 100% client-side. Your data lives in localStorage and goes nowhere. Not even to us.</p>
+      </div>
+      <div class="about-card">
+        <div class="about-card-num">02</div>
+        <h3>Multi-user design</h3>
+        <p>Multiple people can use the same device with separate accounts. All data is isolated per username.</p>
+      </div>
+      <div class="about-card">
+        <div class="about-card-num">03</div>
+        <h3>Open simplicity</h3>
+        <p>Plain HTML, CSS, and JavaScript. No framework, no build step. Easy to understand, easy to modify.</p>
+      </div>
+    </div>
+
+    <div class="about-manifest">
+      <div class="manifest-line">
+        <span class="ml-num">—</span>
+        <span>Built without frameworks. No React, no Vue, no build tools.</span>
+      </div>
+      <div class="manifest-line">
+        <span class="ml-num">—</span>
+        <span>No analytics, no tracking, no third-party scripts beyond fonts and Chart.js.</span>
+      </div>
+      <div class="manifest-line">
+        <span class="ml-num">—</span>
+        <span>Works offline after first load. Your browser is the server.</span>
+      </div>
+      <div class="manifest-line">
+        <span class="ml-num">—</span>
+        <span>Free forever. Open source principles. No upsells.</span>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band">
+    <div class="cta-inner">
+      <h2>Start tracking today.</h2>
+      <p>No signup. No email. Just open and go.</p>
+      <a href="login.html" class="btn-primary">Launch App →</a>
+    </div>
+    <div class="cta-glow"></div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-left">
+      <a href="index.html" class="nav-logo footer-logo-link">
+        <svg class="logo-icon logo-sm" viewBox="0 0 36 36" fill="none">
+          <rect width="36" height="36" rx="10" fill="#b8f55a"/>
+          <path d="M10 18h16M18 10v16" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="18" cy="18" r="5" stroke="#000" stroke-width="2" fill="none"/>
+        </svg>
+        <span>Xpens</span>
+      </a>
+      <p>Your data never leaves your browser.</p>
+    </div>
+    <div class="footer-links">
+      <a href="features.html">Features</a>
+      <a href="about.html">About</a>
+      <a href="login.html">Login</a>
+    </div>
+  </footer>
+
+  <script src="js/auth.js"></script>
+  <script>function toggleMenu() { document.getElementById('mobile-menu').classList.toggle('open'); }</script>
+</body>
+</html>

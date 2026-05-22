@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login — Xpens</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/landing.css"/>
+</head>
+<body class="auth-page">
+
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">
+      <svg class="logo-icon" viewBox="0 0 36 36" fill="none">
+        <rect width="36" height="36" rx="10" fill="#b8f55a"/>
+        <path d="M10 18h16M18 10v16" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="18" cy="18" r="5" stroke="#000" stroke-width="2" fill="none"/>
+        <path d="M13 13l10 10M23 13L13 23" stroke="#000" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
+      </svg>
+      <span>Xpens</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="about.html">About</a>
+    </div>
+  </nav>
+
+  <!-- AUTH LAYOUT -->
+  <div class="auth-layout">
+    <div class="auth-bg">
+      <div class="blob blob1"></div>
+      <div class="blob blob2"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <button class="back-btn back-btn-auth" onclick="history.back()">← Back</button>
+
+    <div class="auth-split">
+      <!-- LEFT PANEL -->
+      <div class="auth-info">
+        <div class="auth-info-brand">
+          <svg class="logo-icon logo-xl" viewBox="0 0 36 36" fill="none">
+            <rect width="36" height="36" rx="10" fill="#b8f55a"/>
+            <path d="M10 18h16M18 10v16" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="18" cy="18" r="5" stroke="#000" stroke-width="2" fill="none"/>
+            <path d="M13 13l10 10M23 13L13 23" stroke="#000" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
+          </svg>
+          <span class="auth-brand-name">Xpens</span>
+        </div>
+        <h2 class="auth-info-title">Your personal<br/>finance<br/><span class="gradient-text">dashboard awaits.</span></h2>
+        <ul class="auth-perks">
+          <li><span class="perk-check">✓</span> Free forever</li>
+          <li><span class="perk-check">✓</span> No email needed</li>
+          <li><span class="perk-check">✓</span> Data never leaves your device</li>
+          <li><span class="perk-check">✓</span> Multiple accounts supported</li>
+        </ul>
+      </div>
+
+      <!-- RIGHT: FORM CARD -->
+      <div class="auth-card">
+        <div class="auth-tabs">
+          <button class="auth-tab active" id="tab-login" onclick="switchTab('login')">Sign In</button>
+          <button class="auth-tab" id="tab-register" onclick="switchTab('register')">Register</button>
+        </div>
+
+        <!-- Login Form -->
+        <div class="auth-form" id="form-login">
+          <div class="form-group">
+            <label>Username</label>
+            <input type="text" id="login-user" placeholder="Enter your username" autocomplete="username"/>
+          </div>
+          <div class="form-group">
+            <label>Password</label>
+            <input type="password" id="login-pass" placeholder="Enter your password" autocomplete="current-password"/>
+          </div>
+          <div class="auth-error" id="login-error"></div>
+          <button class="auth-btn" onclick="handleLogin()">Sign In →</button>
+        </div>
+
+        <!-- Register Form -->
+        <div class="auth-form hidden" id="form-register">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" id="reg-name" placeholder="e.g. Ravi Kumar" autocomplete="name"/>
+          </div>
+          <div class="form-group">
+            <label>Username</label>
+            <input type="text" id="reg-user" placeholder="Choose a username" autocomplete="username"/>
+          </div>
+          <div class="form-group">
+            <label>Password</label>
+            <input type="password" id="reg-pass" placeholder="Choose a password (min 4 chars)" autocomplete="new-password"/>
+          </div>
+          <div class="auth-error" id="reg-error"></div>
+          <button class="auth-btn" onclick="handleRegister()">Create Account →</button>
+        </div>
+
+        <div class="auth-footer-note">
+          No data is ever sent to any server. Everything stays in your browser.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>
